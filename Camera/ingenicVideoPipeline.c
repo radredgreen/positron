@@ -122,7 +122,7 @@ static const HAPLogObject logObject = { .subsystem = kHAP_LogSubsystem, .categor
 
 //for gc2053
 #define EXP_NIGHT_THRESHOLD 30000 
-#define EXP_DAY_THRESHOLD 600 //5900 
+#define EXP_DAY_THRESHOLD 5900 
 #define EXP_IR_OFF_THRESHOLD 600
 #define EXP_IR_THRESHOLD 30000
 
